@@ -1,11 +1,12 @@
 import { Route, Routes } from "react-router-dom";
 import HomePage from "./pages/HomePage";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
       <Routes>
-        <Route index path="/" element={
-          <HomePage />} />
+        <Route index path="/" element={<HomePage />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
   )
 }
